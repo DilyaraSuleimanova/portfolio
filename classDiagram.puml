@@ -1,0 +1,83 @@
+@startuml
+
+skinparam classAttributeIconSize 0
+
+enum Language {
+    KK
+    RU
+    EN
+}
+
+class Portfolio {
+    - title: LocalizedText
+    - profile: Profile
+    - education: Education
+    - skills: List<Skill>
+    - projects: List<Project>
+    - contacts: List<ContactLink>
+    + getContent(language: Language)
+}
+
+class LocalizedText {
+    - kk: String
+    - ru: String
+    - en: String
+    + getText(language: Language): String
+}
+
+class Profile {
+    - fullName: LocalizedText
+    - introduction: LocalizedText
+    - biography: LocalizedText
+    - photoUrl: String
+}
+
+class Education {
+    - institution: LocalizedText
+    - degree: LocalizedText
+    - fieldOfStudy: LocalizedText
+    - description: LocalizedText
+}
+
+class Skill {
+    - name: String
+    - category: String
+    - proficiency: String
+}
+
+class Project {
+    - title: LocalizedText
+    - description: LocalizedText
+    - technologies: List<String>
+    - imageUrl: String
+    - githubUrl: String
+}
+
+class ContactLink {
+    - type: String
+    - url: String
+    - label: LocalizedText
+}
+
+class LanguageManager {
+    - currentLanguage: Language
+    + setLanguage(language: Language): void
+    + getLanguage(): Language
+    + loadTranslations(): void
+}
+
+Portfolio "1" *-- "1" Profile
+Portfolio "1" *-- "*" Education
+Portfolio "1" *-- "*" Skill
+Portfolio "1" *-- "*" Project
+Portfolio "1" *-- "*" ContactLink
+
+Profile ..> LocalizedText
+Education ..> LocalizedText
+Project ..> LocalizedText
+ContactLink ..> LocalizedText
+
+LanguageManager --> Language
+LanguageManager ..> Portfolio : selects language
+
+@enduml
