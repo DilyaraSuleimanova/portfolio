@@ -1,0 +1,30 @@
+@startuml
+left to right direction
+
+actor Visitor
+
+rectangle "Personal Portfolio Website" {
+    usecase "View Introduction" as UC1
+    usecase "View Education" as UC2
+    usecase "View Technical Skills" as UC3
+    usecase "Explore Projects" as UC4
+    usecase "Change Language" as UC5
+
+    usecase "Open GitHub" as UC6
+    usecase "Open WhatsApp" as UC7
+    usecase "Open Telegram" as UC8
+    usecase "Open LinkedIn" as UC9
+}
+
+Visitor --> UC1
+Visitor --> UC2
+Visitor --> UC3
+Visitor --> UC4
+Visitor --> UC5
+
+UC6 ..> UC1 : <<extend>>
+UC7 ..> UC1 : <<extend>>
+UC8 ..> UC1 : <<extend>>
+UC9 ..> UC1 : <<extend>>
+
+@enduml
