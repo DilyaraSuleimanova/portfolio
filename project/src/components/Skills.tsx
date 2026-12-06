@@ -6,7 +6,7 @@ export default function Skills({ language }: Props) {
   const categories = Object.keys(skillCategoryLabels) as SkillCategory[];
 
   return (
-    <section id="skills" className="scroll-mt-20 bg-white py-16 sm:py-20">
+    <section id="skills" className="animate-slide-up scroll-mt-20 bg-white py-16 sm:py-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <h2 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
           {t(ui.skillsTitle, language)}

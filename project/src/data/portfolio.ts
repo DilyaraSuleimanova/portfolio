@@ -28,6 +28,10 @@ export const ui = {
   degreeLabel: { kk: 'Дәреже', ru: 'Степень', en: 'Degree' },
   fieldLabel: { kk: 'Мамандық', ru: 'Направление', en: 'Field of Study' },
   periodLabel: { kk: 'Оқу кезеңі', ru: 'Период обучения', en: 'Period' },
+  highSchoolLabel: { kk: 'Орта білім', ru: 'Среднее образование', en: 'Secondary Education' },
+  completedSubjectsTitle: { kk: 'Оқылған пәндер', ru: 'Изученные дисциплины', en: 'Completed Subjects' },
+  careerTitle: { kk: 'Мансап жоспары', ru: 'Карьерный план', en: 'Career Plan' },
+  careerGoal: { kk: 'Android әзірлеуші болу', ru: 'Стать Android-разработчиком', en: 'Become an Android developer' },
   skillsTitle: { kk: 'Дағдылар', ru: 'Навыки', en: 'Skills' },
   skillsSubtitle: {
     kk: 'Практикалық жобаларда қолданған технологиялар',
@@ -78,8 +82,7 @@ export const profile = {
     ru: 'С тех пор, как я написала свою первую программу в школе, информационные технологии стали для меня творческим и профессиональным направлением. В университете я освоила алгоритмы, структуры данных, объектно-ориентированное программирование и основы веб-разработки. Выполняю учебные проекты на C++, Java, Python и JavaScript, а в свободное время создаю веб-проекты на HTML, CSS и JavaScript. Моя цель — углубить свои знания и стать разработчиком, создающей настоящие продукты.',
     en: 'Ever since I wrote my first program at school, information technology has been both a creative and professional path for me. At university I have mastered algorithms, data structures, object-oriented programming and the fundamentals of web development. I work on course projects in C++, Java, Python and JavaScript, and in my free time I build web projects with HTML, CSS and JavaScript. My goal is to deepen my knowledge and become a developer who builds real products.',
   },
-  photoUrl:
-    '/IMG_2107.JPG',
+  photoUrl: '/IMG_2107.JPG',
 };
 
 export const education = {
@@ -108,6 +111,16 @@ export const education = {
     ru: 'Алгоритмы и структуры данных, базы данных, веб-разработка, основы сетевой безопасности и искусственного интеллекта.',
     en: 'Algorithms and data structures, databases, web development, fundamentals of network security and artificial intelligence.',
   },
+  highSchool: {
+    kk: 'М.Ганди атындағы №92 мамандандырылған лицей',
+    ru: 'Специализированный лицей №92 имени М.Ганди',
+    en: 'Specialized Lyceum No. 92 named after M. Gandhi',
+  },
+  completedSubjects: [
+    { kk: 'ADS C++ тілінде', ru: 'ADS на C++', en: 'ADS in C++' },
+    { kk: 'OOP Java тілінде', ru: 'OOP на Java', en: 'OOP in Java' },
+    { kk: 'C++ және Python тілдеріндегі бағдарламалау принциптері', ru: 'Принципы программирования на C++ и Python', en: 'Programming Principles in C++ and Python' },
+  ],
 };
 
 export type Skill = {
@@ -213,7 +226,7 @@ export type ContactLink = {
 
 export const contactLinks: ContactLink[] = [
   { type: 'github', url: 'https://github.com/DilyaraSuleimanova', handle: 'github.com/DilyaraSuleimanova' },
-  { type: 'whatsapp', url: 'https://wa.me/77777315544', handle: '+7 777 731 55 44' },
+  { type: 'whatsapp', url: 'https://wa.me/77777315544', handle: '+7 777 7315544' },
   { type: 'telegram', url: 'https://t.me/disul', handle: 't.me/disul' },
   { type: 'linkedin', url: 'https://www.linkedin.com/in/dilyara-suleimanova/', handle: 'in/dilyara-suleimanova' },
 ];

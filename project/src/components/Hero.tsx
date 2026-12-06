@@ -6,7 +6,7 @@ type Props = { language: Language };
 
 export default function Hero({ language }: Props) {
   return (
-    <section id="about" className="scroll-mt-20 bg-gradient-to-b from-teal-50 via-white to-white">
+    <section id="about" className="animate-slide-up scroll-mt-20 bg-gradient-to-b from-teal-50 via-white to-white">
       <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-10 px-4 pb-16 pt-28 sm:px-6 sm:pt-32 md:grid-cols-[1.2fr_0.8fr] md:pb-24">
         <div>
           <p className="text-sm font-semibold uppercase tracking-widest text-teal-700">
@@ -58,7 +58,7 @@ export default function Hero({ language }: Props) {
 
 export function Biography({ language }: Props) {
   return (
-    <section className="bg-white py-16 sm:py-20">
+    <section className="animate-slide-up bg-white py-16 sm:py-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <h2 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
           {t(ui.aboutTitle, language)}

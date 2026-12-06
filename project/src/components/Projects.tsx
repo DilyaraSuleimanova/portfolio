@@ -5,7 +5,7 @@ type Props = { language: Language };
 
 export default function Projects({ language }: Props) {
   return (
-    <section id="projects" className="scroll-mt-20 bg-slate-50 py-16 sm:py-20">
+    <section id="projects" className="animate-slide-up scroll-mt-20 bg-slate-50 py-16 sm:py-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <h2 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
           {t(ui.projectsTitle, language)}

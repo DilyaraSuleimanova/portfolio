@@ -6,7 +6,7 @@ type Props = { language: Language };
 
 export default function Contact({ language }: Props) {
   return (
-    <section id="contact" className="scroll-mt-20 bg-slate-900 py-16 text-slate-100 sm:py-20">
+    <section id="contact" className="animate-slide-up scroll-mt-20 bg-slate-900 py-16 text-slate-100 sm:py-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <h2 className="text-2xl font-bold tracking-tight text-white sm:text-3xl">
           {t(ui.contactTitle, language)}
